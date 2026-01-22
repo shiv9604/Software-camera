@@ -1,3 +1,4 @@
+// Check hardwares compatibility with software camera's.
 function canSupportSoftwareCamera(required, hardwareCameras) {
     const { minDistance, maxDistance, minLight, maxLight } = required;
     const distanceStep = 1;
